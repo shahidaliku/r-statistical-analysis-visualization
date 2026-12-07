@@ -1,0 +1,20 @@
+
+Call:
+lm(formula = score ~ study_hours + attendance, data = research_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-13.1183  -4.2319  -0.5814   4.0744  21.9353 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  21.8071     3.3598   6.491 1.23e-09 ***
+study_hours   4.0067     0.2117  18.922  < 2e-16 ***
+attendance    0.2841     0.0398   7.138 4.02e-11 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 6.635 on 147 degrees of freedom
+Multiple R-squared:  0.7231,	Adjusted R-squared:  0.7193 
+F-statistic: 191.9 on 2 and 147 DF,  p-value: < 2.2e-16
+
